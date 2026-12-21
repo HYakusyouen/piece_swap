@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PIECE_SWAP WEB</title>
+
+    <script type="module"
+        src="https://pyscript.net/releases/2025.8.1/core.js">
+    </script>
+
+    <style>
+
+        body {
+            background-color: #8b5e2b;
+            color: white;
+            text-align: center;
+            margin: 8px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 8px;
+        }
+
+        canvas {
+            max-width: min(100%, 650px);
+            height: auto;
+            display: block;
+            margin: auto;
+            touch-action: none;
+        }
+
+        button, select {
+            background-color: #dddddd;
+            color: black;
+            border: 2px solid #555555;
+            border-radius: 10px;
+            padding: 8px;
+            margin: 5px;
+            font-size: 16px;
+        }
+
+        select {
+            max-width: 60%;
+        }
+
+        /* クリアポップアップ */
+        #win_popup {
+            width: 85%;
+            max-width: 380px;
+            box-sizing: border-box;
+
+            background-color: #fff4cf;
+            color: black;
+
+            border: 4px solid #e0b225;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        #win_popup h2 {
+            color: #cc0000;
+            font-size: 30px;
+        }
+
+        #win_popup::backdrop {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        /* 完成図 */
+        #answer_canvas {
+            max-width: 180px;
+            height: auto;
+            margin: auto;
+        }
+
+        /* ゲーム全体の配置 */
+        .game_layout {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            margin: auto;
+        }
+
+        /* プレイ用碁盤 */
+        .board_area {
+            width: 100%;
+            max-width: 650px;
+            min-width: 0;
+        }
+
+        #game_canvas {
+            max-width: 100%;
+            width: auto;
+            height: auto;
+        }
+
+        /* メッセージ */
+        #game_message {
+            font-size: 15px;
+            margin: 6px 0;
+        }
+
+        /* 操作ボタンと完成図 */
+        .side_panel {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            max-width: 650px;
+        }
+
+        /* 操作ボタン */
+        .controls {
+            flex: 1;
+            min-width: 0;
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4px;
+        }
+
+        .controls button,
+        .controls select {
+            font-size: 14px;
+            padding: 6px 8px;
+            margin: 2px;
+            max-width: 100%;
+        }
+
+        /* 完成図 */
+        #answer_area {
+            width: 40%;
+            max-width: 180px;
+            flex-shrink: 0;
+        }
+
+        #answer_area[hidden] {
+            display: none;
+        }
+
+        #answer_area p {
+            margin: 3px 0;
+            font-size: 14px;
+        }
+
+        #answer_canvas {
+            max-width: 100%;
+            height: auto;
+        }
+
+
+
+
+
+        /* ガイドポップアップ */
+        #guide_popup {
+            width: 85%;
+            max-width: 450px;
+            max-height: 85vh;
+            box-sizing: border-box;
+
+            background-color: #fffdf0;
+            color: black;
+
+            border: 3px solid #8b5e2b;
+            border-radius: 15px;
+            padding: 15px;
+        }
+
+        #guide_popup::backdrop {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        #guide_popup h2 {
+            color: #8b5e2b;
+            font-size: 22px;
+            margin: 5px;
+        }
+
+        /* ガイド説明文 */
+        .guide_content {
+            text-align: left;
+            font-size: 15px;
+            line-height: 1.6;
+            max-height: 50vh;
+            overflow-y: auto;
+        }
+
+        .guide_content h3 {
+            color: #8b5e2b;
+            font-size: 17px;
+        }
+
+        /* ホームページへ戻るボタン */
+        .home_button {
+            display: inline-block;
+            background-color: #4169e1;
+            color: white;
+
+            border: 2px solid white;
+            border-radius: 10px;
+
+            padding: 6px 8px;
+            margin: 2px;
+
+            font-size: 14px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+
+
+
+
+
+
+
+
+
+        /* 横向き画面の場合 */
+        @media (orientation: landscape) {
+
+            .game_layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+            }
+
+            .board_area {
+                flex: 1;
+            }
+
+            #game_canvas {
+                max-height: calc(100dvh - 85px);
+            }
+
+            .side_panel {
+                flex-direction: column;
+                align-items: center;
+                width: 32%;
+                max-width: 300px;
+            }
+
+            #answer_area {
+                width: 100%;
+                max-width: 200px;
+            }
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>PIECE_SWAP WEB</h1>
+
+    <div class="game_layout">
+
+        <!-- プレイ用碁盤 -->
+        <div class="board_area">
+
+            <canvas id="game_canvas"
+                    width="450"
+                    height="450">
+            </canvas>
+
+            <p id="game_message">
+                問題を選択してください
+            </p>
+
+        </div>
+
+        <!-- 操作ボタンと完成図 -->
+        <div class="side_panel">
+
+            <div class="controls">
+
+                <select id="map_select">
+                    <option value="">問題を選択</option>
+                </select>
+
+                <button id="load_button">
+                    問題読込
+                </button>
+
+                <button id="reset_button">
+                    リスタート
+                </button>
+
+                <select id="level_select">
+                    <option value="0">回転なし</option>
+                    <option value="1">レベル1</option>
+                    <option value="2">レベル2</option>
+                    <option value="3">レベル3</option>
+                </select>
+
+                <button id="rotate_button">
+                    ↶ 90度回転
+                </button>
+
+                <select id="hint_select">
+                    <option value="0">ヒント0</option>
+                    <option value="1">ヒント1</option>
+                    <option value="2">ヒント2</option>
+                </select>
+
+
+
+
+                <button id="guide_button">
+                    ガイド
+                </button>
+
+                <a href="https://www.hyakusyouen.com/"
+                class="home_button">
+                    ホームページへ戻る
+                </a>
+
+
+
+
+
+
+
+
+
+            </div>
+
+            <!-- 完成図 -->
+            <div id="answer_area" hidden>
+
+                <p>完成図</p>
+
+                <canvas id="answer_canvas"
+                        width="200"
+                        height="200">
+                </canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- クリアポップアップ -->
+    <dialog id="win_popup">
+
+        <h2>クリア！</h2>
+
+        <h3>おめでとうございます！</h3>
+
+        <p>すべてのピースがそろいました。</p>
+
+        <button id="win_close_button">
+            OK
+        </button>
+
+    </dialog>
+
+
+    <!-- 遊び方ガイド -->
+    <dialog id="guide_popup">
+
+        <h2>PIECE_SWAP 遊び方ガイド</h2>
+
+        <div class="guide_content">
+
+            <h3>■ ゲームの目的</h3>
+
+            <p>
+                バラバラに配置されたピースの位置と向きを
+                そろえて、1枚の絵を完成させるパズルです。
+            </p>
+
+            <h3>■ ピースの交換</h3>
+
+            <p>
+                最初に交換したいピースを選択します。
+                選択されたピースには黄色の枠が表示されます。
+                次に別のピースを選択すると、
+                2つのピースの位置が入れ替わります。
+            </p>
+
+            <h3>■ 選択の解除</h3>
+
+            <p>
+                選択中のピースをもう一度タップすると、
+                選択が解除されます。
+            </p>
+
+            <h3>■ ピースの回転</h3>
+
+            <p>
+                回転させたいピースを選択し、
+                90度回転ボタンを押してください。
+                反時計回りに90度ずつ回転します。
+                正しい向きになると選択が解除されます。
+            </p>
+
+            <h3>■ 難易度レベル</h3>
+
+            <p>
+                回転なし：すべてのピースが正しい向きです。
+            </p>
+
+            <p>
+                レベル1：一部のピースが90度回転します。
+            </p>
+
+            <p>
+                レベル2：90度または180度回転します。
+            </p>
+
+            <p>
+                レベル3：90度、180度、270度の
+                回転が加わります。
+            </p>
+
+            <h3>■ ヒント機能</h3>
+
+            <p>
+                ヒント0：完成図を表示しません。
+            </p>
+
+            <p>
+                ヒント1：完成図を表示します。
+            </p>
+
+            <p>
+                ヒント2：完成図のピースを選択すると、
+                盤上の対応するピースが緑色の枠で
+                強調表示されます。
+            </p>
+
+            <h3>■ 問題読込</h3>
+
+            <p>
+                問題一覧から好きな問題を選択し、
+                問題読込ボタンを押してください。
+            </p>
+
+            <h3>■ リスタート</h3>
+
+            <p>
+                現在の問題を初期状態に戻し、
+                最初からやり直します。
+            </p>
+
+            <h3>■ クリア</h3>
+
+            <p>
+                すべてのピースの位置と向きが
+                正しくなるとクリアです。
+                完成した絵を楽しんでください。
+            </p>
+
+        </div>
+
+        <button id="guide_close">
+            閉じる
+        </button>
+
+    </dialog>
+
+
+
+
+
+
+    <script type="py"
+            src="main.py?v=6" async>
+    </script>
+
+</body>
+
+</html>

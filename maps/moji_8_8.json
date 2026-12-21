@@ -1,0 +1,1695 @@
+{
+  "cols": 8,
+  "rows": 8,
+  "cell": 84,
+  "grid_visible": true,
+  "grid_color": [
+    255,
+    255,
+    255
+  ],
+  "grid_kazu": 3,
+  "grid_width": 1,
+  "board": [
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ],
+    [
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      },
+      {
+        "image_name": "",
+        "folder": "",
+        "walk": 0,
+        "flag_1": false,
+        "flag_2": false,
+        "damage": 0,
+        "point": 0,
+        "keyword_1": "",
+        "keyword_2": "",
+        "message_1": "",
+        "message_2": "",
+        "message_3": ""
+      }
+    ]
+  ],
+  "pieces": [
+    {
+      "x": 0,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_0.png"
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_1.png"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_2.png"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_3.png"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_4.png"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_5.png"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_6.png"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_0_7.png"
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_0.png"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_1.png"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_2.png"
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_3.png"
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_4.png"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_5.png"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_6.png"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_1_7.png"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_0.png"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_1.png"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_2.png"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_3.png"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_4.png"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_5.png"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_6.png"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_2_7.png"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_0.png"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_1.png"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_2.png"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_3.png"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_4.png"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_5.png"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_6.png"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_3_7.png"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_0.png"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_1.png"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_2.png"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_3.png"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_4.png"
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_5.png"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_6.png"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_4_7.png"
+    },
+    {
+      "x": 1,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_0.png"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_1.png"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_2.png"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_3.png"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_4.png"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_5.png"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_6.png"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_5_7.png"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_0.png"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_1.png"
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_2.png"
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_3.png"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_4.png"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_5.png"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_6.png"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_6_7.png"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_0.png"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_1.png"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_2.png"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_3.png"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_4.png"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_5.png"
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_6.png"
+    },
+    {
+      "x": 6,
+      "y": 7,
+      "folder": "野＿黄_8-8",
+      "image_name": "野＿黄_8-8_7_7.png"
+    }
+  ],
+  "ally_hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "enemy_hand": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "answer_board": [
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_0_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_1_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_2_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_3_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_4_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_5_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_6_7.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_0.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_1.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_2.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_3.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_4.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_5.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_6.png",
+        "message_1": ""
+      },
+      {
+        "folder": "野＿黄_8-8",
+        "image_name": "野＿黄_8-8_7_7.png",
+        "message_1": ""
+      }
+    ]
+  ]
+}

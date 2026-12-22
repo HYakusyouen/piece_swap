@@ -1,0 +1,316 @@
+{
+  "players": [
+    {
+      "image_name": "nudori_sikaku.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "light_gray.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "seisikakkei.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "blue_gray.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "daizu.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "gray.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "green.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "indig.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "kimidori.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "koi_red.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "light_daizu.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "light_yell.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "murasaki.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "orenge.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "rabenda.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "red.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "ro-zu.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "siro.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "tya.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "white.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "yellow.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "black.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "blue.png",
+      "folder": "tiles1",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_0_0.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_0_1.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_0_2.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_0_3.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_1_0.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_1_1.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_1_2.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_1_3.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_2_0.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_2_1.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_2_2.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_2_3.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_3_0.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_3_1.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_3_2.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    },
+    {
+      "image_name": "富士山_4-4_3_3.png",
+      "folder": "富士山_4-4",
+      "team": "ally",
+      "moves": [],
+      "flag": "flag",
+      "keyword": ""
+    }
+  ]
+}
